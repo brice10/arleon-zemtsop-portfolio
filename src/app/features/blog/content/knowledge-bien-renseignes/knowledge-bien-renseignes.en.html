@@ -1,0 +1,25 @@
+<app-post-shell slug="knowledge-bien-renseignes">
+  <p class="text-xl text-white">🧠 <strong>My microservices are not smart</strong>: they are well informed! Here is everything they know, and where it is written 📓</p>
+  <p>When you hear "a service that heals itself", you quickly picture some AI hidden somewhere. 🤖 In my test online store, there is none (not yet 😏). What lets it cope on its own is first of all what it KNOWS.</p>
+  <p>In the MAPE-K loop (monitor, analyze, plan, execute), that is the job of the letter we talk about the least: the K, for Knowledge, the knowledge the four other phases share. Without it, you monitor without knowing what to look for, and you act without knowing why. 🧩</p>
+  <p>Take TeaStore, my test store, made of several small services. Persistence is the one that talks to the database, and I make it able to react on its own the day that database goes down. 🗄️ For that, it has to know three things:</p>
+  <p>1️⃣ <strong>What it watches</strong> 👀</p>
+  <p>Every 5 seconds, Persistence sends a small check to the database and records two signals of different natures: the state of the network connection and how long the database takes to answer. Knowing which ones to watch is already knowledge, and the most precious kind!</p>
+  <p>2️⃣ <strong>What it calls abnormal</strong> 🚦</p>
+  <p>3 seconds to answer: slow, or serious? For the service that talks to it, the answer is written down: beyond 5,000 ms, or if the network connection is lost, an event is triggered, DatabaseUnavailableEvent. The return to normal has its own condition and its own name too: DatabaseAvailableEvent.</p>
+  <p>3️⃣ <strong>What it shares</strong> 🤝</p>
+  <p>As soon as the event is triggered, Persistence serves what it keeps in memory (its cache) and broadcasts its status to the other services: WebUI, the one users interact with from their smartphone or computer, displays a maintenance message, and Recommender switches to low power mode. Each of them knows what state the store is in without having queried the database, and when it restarts on its own, the second event brings everyone up to date. 🔄</p>
+  <p>All that knowledge, in my test store, is carried by AdaptiFlow: it is written in Java, in the rules of each service (its evaluators, its events, its subscribers, its observation pace). Every service thus carries its own knowledge and keeps its independence. 📦</p>
+  <p>The moral of the story: <strong>what makes a service autonomous is not what it does, it is what it knows</strong>. 💡 The four other letters act, the K tells them why.</p>
+  <p>What about you: what is THE one thing a new colleague absolutely has to know before being left to cope on their own? 😄 Tell me 👇 in the comments!</p>
+  <p>🔔 Follow me so you don't miss what my microservices learn next! 🎓🔬</p>
+  <ul class="mt-8 flex list-none flex-wrap gap-2 space-y-0 pl-0">
+    <li class="tag">#AutonomicComputing</li>
+    <li class="tag">#MAPEK</li>
+    <li class="tag">#SelfAdaptiveSystems</li>
+    <li class="tag">#CloudComputing</li>
+    <li class="tag">#AdaptiFlow</li>
+    <li class="tag">#Inria</li>
+    <li class="tag">#UnivLille</li>
+  </ul>
+</app-post-shell>

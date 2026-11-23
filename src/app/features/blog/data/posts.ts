@@ -12,6 +12,104 @@ import { BlogPost } from '../blog.model';
 export const POSTS: BlogPost[] = [
   // ---- Série LinkedIn (depuis le 30 oct. 2026) : articles courts, gabarit `PostShell`.
   {
+    slug: 'carnet-de-bord-loin-de-l-ecran',
+    emoji: '🎧',
+    year: 2026,
+    date: '2026-11-23',
+    categories: ['phd'],
+    readingMinutes: 3,
+    tag: { fr: 'Vie de doctorant', en: 'PhD life' },
+    title: {
+      fr: "Rapport de survie d'un doctorant : tout ce qui me tient debout",
+      en: "A PhD student's survival report: everything that keeps me standing",
+    },
+    description: {
+      fr: 'Une playlist par moment, des footings le long de la Deûle, les autres doctorants et le droit de recalibrer : mon kit de survie de thèse, qui ressemble beaucoup à mon sujet de recherche.',
+      en: 'A playlist for every moment, runs along the Deûle, fellow PhD students and the right to recalibrate: my PhD survival kit, which looks a lot like my research topic.',
+    },
+    preview: {
+      fr: {
+        image: '/assets/blog/carnet-de-bord-loin-de-l-ecran/cover.fr.jpg',
+        width: 1080,
+        height: 1080,
+      },
+      en: {
+        image: '/assets/blog/carnet-de-bord-loin-de-l-ecran/cover.en.jpg',
+        width: 1080,
+        height: 1080,
+      },
+    },
+    content: {
+      fr: () =>
+        import('../content/carnet-de-bord-loin-de-l-ecran/carnet-de-bord-loin-de-l-ecran.fr').then(
+          (m) => m.CarnetDeBordLoinDeLEcranFr,
+        ),
+      en: () =>
+        import('../content/carnet-de-bord-loin-de-l-ecran/carnet-de-bord-loin-de-l-ecran.en').then(
+          (m) => m.CarnetDeBordLoinDeLEcranEn,
+        ),
+    },
+  },
+  {
+    slug: 'knowledge-bien-renseignes',
+    emoji: '🧠',
+    year: 2026,
+    date: '2026-11-20',
+    categories: ['research'],
+    readingMinutes: 3,
+    tag: { fr: 'Science', en: 'Research' },
+    title: {
+      fr: 'Mes microservices ne sont pas intelligents : ils sont bien renseignés',
+      en: 'My microservices are not smart: they are well informed',
+    },
+    description: {
+      fr: "Le K de MAPE-K, c'est le savoir que les autres phases se partagent. Sur le service Persistence de TeaStore : ce qu'il regarde, ce qu'il appelle anormal et ce qu'il partage quand la base de données tombe.",
+      en: "The K in MAPE-K is the knowledge the other phases share. On TeaStore's Persistence service: what it watches, what it calls abnormal and what it shares when the database goes down.",
+    },
+    preview: {
+      fr: {
+        image: '/assets/blog/knowledge-bien-renseignes/cover.fr.jpg',
+        width: 1080,
+        height: 1351,
+        slides: [
+          '/assets/blog/knowledge-bien-renseignes/cover.fr.jpg',
+          '/assets/blog/knowledge-bien-renseignes/slide-2.fr.webp',
+          '/assets/blog/knowledge-bien-renseignes/slide-3.fr.webp',
+          '/assets/blog/knowledge-bien-renseignes/slide-4.fr.webp',
+          '/assets/blog/knowledge-bien-renseignes/slide-5.fr.webp',
+          '/assets/blog/knowledge-bien-renseignes/slide-6.fr.webp',
+          '/assets/blog/knowledge-bien-renseignes/slide-7.fr.webp',
+          '/assets/blog/knowledge-bien-renseignes/slide-8.fr.webp',
+        ],
+      },
+      en: {
+        image: '/assets/blog/knowledge-bien-renseignes/cover.en.jpg',
+        width: 1080,
+        height: 1351,
+        slides: [
+          '/assets/blog/knowledge-bien-renseignes/cover.en.jpg',
+          '/assets/blog/knowledge-bien-renseignes/slide-2.en.webp',
+          '/assets/blog/knowledge-bien-renseignes/slide-3.en.webp',
+          '/assets/blog/knowledge-bien-renseignes/slide-4.en.webp',
+          '/assets/blog/knowledge-bien-renseignes/slide-5.en.webp',
+          '/assets/blog/knowledge-bien-renseignes/slide-6.en.webp',
+          '/assets/blog/knowledge-bien-renseignes/slide-7.en.webp',
+          '/assets/blog/knowledge-bien-renseignes/slide-8.en.webp',
+        ],
+      },
+    },
+    content: {
+      fr: () =>
+        import('../content/knowledge-bien-renseignes/knowledge-bien-renseignes.fr').then(
+          (m) => m.KnowledgeBienRenseignesFr,
+        ),
+      en: () =>
+        import('../content/knowledge-bien-renseignes/knowledge-bien-renseignes.en').then(
+          (m) => m.KnowledgeBienRenseignesEn,
+        ),
+    },
+  },
+  {
     slug: 'alerte-neige-abonnes',
     emoji: '❄️',
     year: 2026,

@@ -1,0 +1,25 @@
+<app-post-shell slug="knowledge-bien-renseignes">
+  <p class="text-xl text-white">🧠 <strong>Mes microservices ne sont pas intelligents</strong> : ils sont bien renseignés ! Voici tout ce qu'ils savent, et où c'est écrit 📓</p>
+  <p>Quand on entend « un service qui se répare tout seul », on imagine vite une IA cachée quelque part. 🤖 Dans ma boutique en ligne de test, il n'y en a pas (pas encore 😏). Ce qui lui permet de se débrouiller seul, c'est d'abord ce qu'il SAIT.</p>
+  <p>Dans la boucle MAPE-K (observer, analyser, planifier, agir), c'est le rôle de la lettre dont on parle le moins : le K, pour Knowledge, le savoir que les quatre autres phases se partagent. Sans lui, on observe sans savoir quoi chercher, et on agit sans savoir pourquoi. 🧩</p>
+  <p>Prenons TeaStore, ma boutique de test, faite de plusieurs petits services. Persistence est celui qui parle à la base de données, et je le rends capable de réagir tout seul le jour où cette base tombe. 🗄️ Pour ça, il doit savoir trois choses :</p>
+  <p>1️⃣ <strong>Ce qu'il regarde</strong> 👀</p>
+  <p>Toutes les 5 secondes, Persistence envoie un petit test à la base et relève deux signaux de natures différentes : l'état de la connexion réseau et le temps que la base met à répondre. Savoir lesquels regarder, c'est déjà du savoir, et le plus précieux !</p>
+  <p>2️⃣ <strong>Ce qu'il appelle anormal</strong> 🚦</p>
+  <p>3 secondes pour répondre, c'est lent ou c'est grave ? Pour le service qui lui parle, la réponse est écrite : au-delà de 5 000 ms, ou si la connexion réseau est perdue, un événement est déclenché, DatabaseUnavailableEvent (« base de données indisponible »). Le retour à la normale a lui aussi sa condition et son nom : DatabaseAvailableEvent.</p>
+  <p>3️⃣ <strong>Ce qu'il partage</strong> 🤝</p>
+  <p>Dès que l'événement est déclenché, Persistence sert ce qu'il garde en mémoire (son cache) et diffuse son statut aux autres services : WebUI, celui avec lequel les usagers interagissent depuis leur smartphone ou leur ordinateur, affiche un message de maintenance, et Recommender passe en mode économie. Chacun sait dans quel état est la boutique sans avoir interrogé la base, et quand elle redémarre toute seule, le second événement remet tout le monde au courant. 🔄</p>
+  <p>Tout ce savoir, dans ma boutique de test, c'est AdaptiFlow qui le porte : il est écrit en Java, dans les règles de chaque service (ses évaluateurs, ses événements, ses abonnés, son rythme d'observation). Chaque service transporte ainsi son propre savoir et garde son indépendance. 📦</p>
+  <p>Moralité : <strong>ce qui rend un service autonome, ce n'est pas ce qu'il fait, c'est ce qu'il sait</strong>. 💡 Les quatre autres lettres agissent, le K leur dit pourquoi.</p>
+  <p>Et chez vous, quelle est LA chose qu'un nouveau collègue doit absolument savoir avant qu'on le laisse se débrouiller seul ? 😄 Dites-moi 👇 en commentaire !</p>
+  <p>🔔 Suivez-moi pour ne rien manquer de la suite de mes aventures et de l'évolution de ma thèse ! 🎓🔬</p>
+  <ul class="mt-8 flex list-none flex-wrap gap-2 space-y-0 pl-0">
+    <li class="tag">#AutonomicComputing</li>
+    <li class="tag">#MAPEK</li>
+    <li class="tag">#SelfAdaptiveSystems</li>
+    <li class="tag">#CloudComputing</li>
+    <li class="tag">#AdaptiFlow</li>
+    <li class="tag">#Inria</li>
+    <li class="tag">#UnivLille</li>
+  </ul>
+</app-post-shell>
