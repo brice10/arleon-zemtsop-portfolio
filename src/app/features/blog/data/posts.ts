@@ -12,6 +12,106 @@ import { BlogPost } from '../blog.model';
 export const POSTS: BlogPost[] = [
   // ---- Série LinkedIn (depuis le 30 oct. 2026) : articles courts, gabarit `PostShell`.
   {
+    slug: 'ce-que-mon-article-ne-sait-pas-faire',
+    emoji: '🔬',
+    year: 2026,
+    date: '2026-11-27',
+    categories: ['research'],
+    readingMinutes: 3,
+    tag: { fr: 'Science', en: 'Research' },
+    title: {
+      fr: 'Ce que mon framework ne sait pas faire : la page la plus utile de mon article',
+      en: "What my framework can't do: the most useful page of my paper",
+    },
+    description: {
+      fr: "Adaptations en conflit, événements par appels directs, règles à coder en Java, seuils simples : les quatre limites écrites dans l'article AdaptiFlow, et celle qui a déjà bougé depuis.",
+      en: 'Conflicting adaptations, events sent through direct calls, rules that must be coded in Java, simple thresholds: the four limitations written in the AdaptiFlow paper, and the one that has already moved since.',
+    },
+    preview: {
+      fr: {
+        image: '/assets/blog/ce-que-mon-article-ne-sait-pas-faire/cover.fr.jpg',
+        width: 1080,
+        height: 1351,
+        slides: [
+          '/assets/blog/ce-que-mon-article-ne-sait-pas-faire/cover.fr.jpg',
+          '/assets/blog/ce-que-mon-article-ne-sait-pas-faire/slide-2.fr.webp',
+          '/assets/blog/ce-que-mon-article-ne-sait-pas-faire/slide-3.fr.webp',
+          '/assets/blog/ce-que-mon-article-ne-sait-pas-faire/slide-4.fr.webp',
+          '/assets/blog/ce-que-mon-article-ne-sait-pas-faire/slide-5.fr.webp',
+          '/assets/blog/ce-que-mon-article-ne-sait-pas-faire/slide-6.fr.webp',
+          '/assets/blog/ce-que-mon-article-ne-sait-pas-faire/slide-7.fr.webp',
+          '/assets/blog/ce-que-mon-article-ne-sait-pas-faire/slide-8.fr.webp',
+        ],
+      },
+      en: {
+        image: '/assets/blog/ce-que-mon-article-ne-sait-pas-faire/cover.en.jpg',
+        width: 1080,
+        height: 1351,
+        slides: [
+          '/assets/blog/ce-que-mon-article-ne-sait-pas-faire/cover.en.jpg',
+          '/assets/blog/ce-que-mon-article-ne-sait-pas-faire/slide-2.en.webp',
+          '/assets/blog/ce-que-mon-article-ne-sait-pas-faire/slide-3.en.webp',
+          '/assets/blog/ce-que-mon-article-ne-sait-pas-faire/slide-4.en.webp',
+          '/assets/blog/ce-que-mon-article-ne-sait-pas-faire/slide-5.en.webp',
+          '/assets/blog/ce-que-mon-article-ne-sait-pas-faire/slide-6.en.webp',
+          '/assets/blog/ce-que-mon-article-ne-sait-pas-faire/slide-7.en.webp',
+          '/assets/blog/ce-que-mon-article-ne-sait-pas-faire/slide-8.en.webp',
+        ],
+      },
+    },
+    content: {
+      fr: () =>
+        import('../content/ce-que-mon-article-ne-sait-pas-faire/ce-que-mon-article-ne-sait-pas-faire.fr').then(
+          (m) => m.CeQueMonArticleNeSaitPasFaireFr,
+        ),
+      en: () =>
+        import('../content/ce-que-mon-article-ne-sait-pas-faire/ce-que-mon-article-ne-sait-pas-faire.en').then(
+          (m) => m.CeQueMonArticleNeSaitPasFaireEn,
+        ),
+    },
+  },
+  {
+    slug: 'arbre-premier-redoux',
+    emoji: '🍂',
+    year: 2026,
+    date: '2026-11-25',
+    categories: ['popular'],
+    readingMinutes: 3,
+    tag: { fr: 'Vulgarisation', en: 'Popular science' },
+    title: {
+      fr: 'Un arbre ne refait pas ses feuilles au premier redoux',
+      en: "A tree doesn't grow its leaves back on the first mild day",
+    },
+    description: {
+      fr: "Un redoux en janvier n'est pas le printemps. Le service Recommender de TeaStore suit la même prudence avec deux seuils, 75 % pour ralentir et 60 % pour repartir : l'hystérésis expliquée par un arbre.",
+      en: "A mild week in January is not spring. TeaStore's Recommender service shows the same caution with two thresholds, 75% to slow down and 60% to resume: hysteresis explained by a tree.",
+    },
+    preview: {
+      fr: {
+        image: '/assets/blog/arbre-premier-redoux/cover.fr.jpg',
+        width: 1080,
+        height: 1080,
+        video: '/assets/blog/arbre-premier-redoux/video.fr.mp4',
+      },
+      en: {
+        image: '/assets/blog/arbre-premier-redoux/cover.en.jpg',
+        width: 1080,
+        height: 1080,
+        video: '/assets/blog/arbre-premier-redoux/video.en.mp4',
+      },
+    },
+    content: {
+      fr: () =>
+        import('../content/arbre-premier-redoux/arbre-premier-redoux.fr').then(
+          (m) => m.ArbrePremierRedouxFr,
+        ),
+      en: () =>
+        import('../content/arbre-premier-redoux/arbre-premier-redoux.en').then(
+          (m) => m.ArbrePremierRedouxEn,
+        ),
+    },
+  },
+  {
     slug: 'carnet-de-bord-loin-de-l-ecran',
     emoji: '🎧',
     year: 2026,

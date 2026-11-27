@@ -1,0 +1,29 @@
+<app-post-shell slug="arbre-premier-redoux">
+  <p class="text-xl text-white">🍂 Un arbre ne refait pas ses feuilles au premier redoux… et c'est comme ça que <strong>mes microservices ne s'affolent pas</strong> ! 🌳</p>
+  <p>Fin novembre à Lille : les arbres de ma rue sont nus, et ils ont bien raison ! 🍂 Une feuille, en hiver, coûte plus qu'elle ne rapporte : peu de lumière, du gel, de l'eau perdue pour rien. Alors dès que les jours raccourcissent, l'arbre lâche tout et passe en mode économie. 😴</p>
+  <p>Mais le plus impressionnant, c'est la suite. Il y a toujours une semaine de janvier où le thermomètre grimpe à 15 °C (oui, même à Lille 😅), et l'arbre… ne bouge pas ! Pas un bourgeon. Parce qu'un arbre qui repart au premier redoux se fait rattraper par le gel suivant et y laisse ses bourgeons. Avant de refaire ses feuilles, il attend une vraie preuve que le printemps est là. 🌱</p>
+  <p>Et cette prudence-là, c'est EXACTEMENT celle que je donne à mes microservices ! 🤓☁️</p>
+  <p>Dans ma boutique en ligne de test (TeaStore, une petite boutique de thé), le service Recommender est celui qui propose des produits aux visiteurs. Toutes les 5 secondes, il regarde son propre processeur, et dès qu'il dépasse 75 %, il comprend qu'une vague de visiteurs le met sous pression : il passe en mode économie, avec des recommandations plus légères à calculer. Jusque-là, rien de compliqué ! 🔋</p>
+  <p>Le piège, c'est le retour à la normale. Cinq secondes plus tard, le processeur redescend à 72 %. Alors, on repart en mode normal ? Si la règle était « au-dessus de 75 % on ralentit, en dessous on repart », le service rallumerait tout… et se retrouverait à 78 % à la mesure suivante. Il passerait sa journée à changer de mode toutes les 5 secondes, comme un arbre qui ferait et perdrait ses feuilles chaque matin ! 🍃🍂🍃</p>
+  <p>Avec AdaptiFlow, le Recommender suit donc une règle à <strong>deux seuils</strong>, et non un seul :</p>
+  <ul>
+    <li>🍂 Au-dessus de 75 % : il ralentit et passe en mode économie.</li>
+    <li>⏳ Entre 60 et 75 % : il ne change rien, il attend.</li>
+    <li>🌱 Sous 60 % : la pression est vraiment retombée, il repart en mode normal.</li>
+  </ul>
+  <p>Ce 72 % qui le tentait, c'est son redoux de janvier : un bon signe, pas une preuve. Dans la boucle MAPE-K (observer, analyser, planifier, agir), tout se joue ici au moment d'analyser : un processeur à 65 % veut dire « tout va bien » pour un service en mode normal, et « pas encore » pour un service en mode économie. 🧠</p>
+  <p>Ma leçon du jour, valable pour un arbre comme pour un microservice : <strong>un service qui bouge au moindre signal ne s'adapte pas, il s'agite</strong> 💡 La prudence, ce n'est pas réagir moins vite, c'est exiger une preuve avant de crier victoire.</p>
+  <p>Racontez-moi la fois où vous avez crié victoire un peu trop tôt ! 😄 👇 en commentaire</p>
+  <p>🔔 A très bientôt pour la suite de mes aventures, entre Cloud et nature !</p>
+  <ul class="mt-8 flex list-none flex-wrap gap-2 space-y-0 pl-0">
+    <li class="tag">#Inria</li>
+    <li class="tag">#UnivLille</li>
+    <li class="tag">#CloudComputing</li>
+    <li class="tag">#AutonomicComputing</li>
+    <li class="tag">#Microservices</li>
+    <li class="tag">#SelfAdaptiveSystems</li>
+    <li class="tag">#MAPEK</li>
+    <li class="tag">#AdaptiFlow</li>
+    <li class="tag">#PhDLife</li>
+  </ul>
+</app-post-shell>

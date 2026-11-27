@@ -1,0 +1,30 @@
+<app-post-shell slug="arbre-premier-redoux">
+  <p class="text-xl text-white">🍂 A tree doesn't grow its leaves back on the first mild day… and that is exactly why <strong>my microservices don't panic</strong>! 🌳</p>
+  <p>Late November in Lille: the trees on my street are bare, and honestly, good call on their part! 🍂 In winter, a leaf costs more than it brings in: little light, frost, water evaporating for nothing. So as soon as the days get shorter, the tree lets everything go and switches to low power mode. 😴</p>
+  <p>But the most impressive part comes next. There is always that one week in January when the thermometer climbs to 15 °C (yes, even in Lille 😅), and the tree… does nothing! Not a single bud. Because a tree that restarts on the first mild day gets caught by the next frost and loses its buds. Before growing its leaves back, it waits for real proof that spring is here. 🌱</p>
+  <p>And that caution is EXACTLY what I give my microservices! 🤓☁️</p>
+  <p>In the online store I use as a test bed (TeaStore, a small tea shop), the Recommender service is the one that suggests products to visitors. Every 5 seconds, it checks its own processor, and as soon as it goes above 75%, it understands that a wave of visitors is putting it under pressure: it switches to low power mode, with recommendations that are lighter to compute. So far, nothing complicated! 🔋</p>
+  <p>The trap is the way back to normal. Five seconds later, the processor drops to 72%. So, back to normal mode? If the rule were "above 75% we slow down, below it we restart", the service would turn everything back on… and find itself at 78% at the next check. It would spend its day switching modes every 5 seconds, like a tree growing and dropping its leaves every single morning! 🍃🍂🍃</p>
+  <p>With AdaptiFlow, the Recommender therefore follows a rule with <strong>two thresholds</strong>, not one:</p>
+  <ul>
+    <li>🍂 Above 75%: it slows down and switches to low power mode.</li>
+    <li>⏳ Between 60 and 75%: it changes nothing, it waits.</li>
+    <li>🌱 Below 60%: the pressure has really dropped, it goes back to normal mode.</li>
+  </ul>
+  <p>That tempting 72% is its mild day in January: a good sign, not proof. In the MAPE-K loop (monitor, analyze, plan, execute), everything is decided here, at the analysis step: a processor at 65% means "all good" for a service in normal mode, and "not yet" for a service in low power mode. 🧠</p>
+  <p>My lesson of the day, and it holds for a tree as much as for a microservice: <strong>a service that moves at the slightest signal is not adapting, it is flailing</strong> 💡 Being careful doesn't mean reacting more slowly, it means demanding proof before declaring victory.</p>
+  <p>Tell me about that one time you declared victory a little too early! 😄 👇 in the comments</p>
+  <p>🔔 See you soon for the next chapter of my adventures, between Cloud and nature!</p>
+  <ul class="mt-8 flex list-none flex-wrap gap-2 space-y-0 pl-0">
+    <li class="tag">#Inria</li>
+    <li class="tag">#UnivLille</li>
+    <li class="tag">#CloudComputing</li>
+    <li class="tag">#AutonomicComputing</li>
+    <li class="tag">#Microservices</li>
+    <li class="tag">#SelfAdaptiveSystems</li>
+    <li class="tag">#MAPEK</li>
+    <li class="tag">#AdaptiFlow</li>
+    <li class="tag">#SciComm</li>
+    <li class="tag">#PhDLife</li>
+  </ul>
+</app-post-shell>

@@ -1,0 +1,27 @@
+<app-post-shell slug="ce-que-mon-article-ne-sait-pas-faire">
+  <p class="text-xl text-white">🙈 What if the most useful page of my research paper was the one listing <strong>what my framework CAN'T do</strong>? 🔬</p>
+  <p>Today is Black Friday: everywhere, shop windows only show the best. 🛍️ I'm going to do the exact opposite and take you into the back room of my 2025 paper on AdaptiFlow: the "Limitations" section, the one you write last and that almost nobody reads. And yet, that is where the questions that get me out of bed in the morning live! 🔬</p>
+  <p>First, what works. My framework makes an existing microservice able to watch its own metrics and change its behavior on its own, following rules written in advance. In my test store, it runs: when the database goes down, the service that talks to it serves its cache, and when the processor heats up, the one that suggests products switches to low power mode. ✅ I could have stopped there and given a nice demo.</p>
+  <p>But in research, the rules of the game are not those of a shop window: in industry, a shaky feature gets pulled from the demo, in a paper, it gets its own section! 😅 Here are the four I wrote there, and why they are still on my mind: 🧭</p>
+  <ul>
+    <li>🥊 <strong>Two rules fighting over</strong> the same service. When two scenarios are triggered at the same time, each rule acts on its own and nothing makes them agree ("the potential for conflicting adaptations", as the paper says). A service told "slow down!" and "speed up!" within the same second haunts me a little. 😬</li>
+    <li>📬 Events that travel <strong>through direct calls</strong>. When a service warns the others, it calls them one by one. The next step announced in the paper: a message bus, a shared mailbox between the services.</li>
+    <li>✍️ Rules you <strong>have to code in Java</strong>. Every evaluator, every event, every subscriber is a class. A developer copes, but the person who knows the business best is not always the one who can code! Hence the wish for a simpler language, to write a rule in your own words.</li>
+    <li>📏 <strong>Simple thresholds</strong> to detect problems. Clear, but blind to everything nobody planned for. The question I find fascinating: would an AI agent do better, and at what cost in resources? 🤖</li>
+  </ul>
+  <p>Since then, one line has already moved: the database, which had to be restarted by hand, now restarts on its own. 🩹 The other three are still open, and that is a good thing!</p>
+  <p>Because an empty "Limitations" section is not a perfect framework: it is <strong>a researcher who has stopped searching</strong> 💡 So I keep mine well filled, and I'll show it to you as it empties out. 🚀</p>
+  <p>Your turn: which weakness of your own work do you prefer to announce yourself, rather than let someone else discover it? 😄 👇 in the comments</p>
+  <p>🔔 Stay tuned for the next chapters of my scientific adventures, limitations included! ⚡</p>
+  <ul class="mt-8 flex list-none flex-wrap gap-2 space-y-0 pl-0">
+    <li class="tag">#AutonomicComputing</li>
+    <li class="tag">#SelfAdaptiveSystems</li>
+    <li class="tag">#CloudComputing</li>
+    <li class="tag">#Microservices</li>
+    <li class="tag">#AdaptiFlow</li>
+    <li class="tag">#Research</li>
+    <li class="tag">#PhDLife</li>
+    <li class="tag">#Inria</li>
+    <li class="tag">#UnivLille</li>
+  </ul>
+</app-post-shell>
