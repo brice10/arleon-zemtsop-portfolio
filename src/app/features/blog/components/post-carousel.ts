@@ -31,7 +31,7 @@ const LABELS: Record<Lang, { previous: string; next: string; slide: string }> = 
     <div class="relative">
       <div
         #track
-        class="flex snap-x snap-mandatory gap-4 overflow-x-auto rounded-2xl pb-3"
+        class="flex snap-x snap-mandatory items-start gap-4 overflow-x-auto rounded-2xl pb-3"
         tabindex="0"
         role="group"
         [attr.aria-label]="alt()"

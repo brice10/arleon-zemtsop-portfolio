@@ -38,7 +38,7 @@ export interface PostPreview {
   height: number;
   /** Courte vidéo muette, jouée au survol de la carte et lisible dans l'article. */
   video?: string;
-  /** Diapositives d'un carrousel, dans l'ordre (la première est `image`). */
+  /** Diapositives ou photos d'un carrousel, dans l'ordre (`image` en est la première, ou un recadrage). */
   slides?: string[];
 }
 

@@ -12,6 +12,57 @@ import { BlogPost } from '../blog.model';
 export const POSTS: BlogPost[] = [
   // ---- Série LinkedIn (depuis le 30 oct. 2026) : articles courts, gabarit `PostShell`.
   {
+    slug: 'medaille-d-or-note-aux-employeurs',
+    emoji: '🥇',
+    year: 2026,
+    date: '2026-11-30',
+    categories: ['phd'],
+    readingMinutes: 3,
+    tag: { fr: 'Vie de doctorant', en: 'PhD life' },
+    title: {
+      fr: "Médaille d'or à l'Open Kyus de Tergnier : note à mes futurs employeurs",
+      en: 'Gold medal at the Tergnier Open Kyus: a note to my future employers',
+    },
+    description: {
+      fr: "Discipliné, travailleur, déterminé, passionné, rigoureux : cinq mots de mon CV, et ce qu'une médaille d'or de judo dit de chacun d'eux.",
+      en: 'Disciplined, hard-working, determined, passionate, rigorous: five words from my resume, and what a judo gold medal says about each of them.',
+    },
+    preview: {
+      fr: {
+        image: '/assets/blog/medaille-d-or-note-aux-employeurs/cover.jpg',
+        width: 720,
+        height: 720,
+        slides: [
+          '/assets/blog/medaille-d-or-note-aux-employeurs/photo-1.jpg',
+          '/assets/blog/medaille-d-or-note-aux-employeurs/photo-2.jpg',
+          '/assets/blog/medaille-d-or-note-aux-employeurs/photo-3.jpg',
+          '/assets/blog/medaille-d-or-note-aux-employeurs/photo-4.jpg',
+        ],
+      },
+      en: {
+        image: '/assets/blog/medaille-d-or-note-aux-employeurs/cover.jpg',
+        width: 720,
+        height: 720,
+        slides: [
+          '/assets/blog/medaille-d-or-note-aux-employeurs/photo-1.jpg',
+          '/assets/blog/medaille-d-or-note-aux-employeurs/photo-2.jpg',
+          '/assets/blog/medaille-d-or-note-aux-employeurs/photo-3.jpg',
+          '/assets/blog/medaille-d-or-note-aux-employeurs/photo-4.jpg',
+        ],
+      },
+    },
+    content: {
+      fr: () =>
+        import('../content/medaille-d-or-note-aux-employeurs/medaille-d-or-note-aux-employeurs.fr').then(
+          (m) => m.MedailleDOrNoteAuxEmployeursFr,
+        ),
+      en: () =>
+        import('../content/medaille-d-or-note-aux-employeurs/medaille-d-or-note-aux-employeurs.en').then(
+          (m) => m.MedailleDOrNoteAuxEmployeursEn,
+        ),
+    },
+  },
+  {
     slug: 'ce-que-mon-article-ne-sait-pas-faire',
     emoji: '🔬',
     year: 2026,
