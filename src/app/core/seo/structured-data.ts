@@ -22,8 +22,8 @@ export function personNode(siteUrl: string, lang: Lang): JsonLd {
     email: `mailto:${SITE.email}`,
     jobTitle:
       lang === 'fr'
-        ? ['Doctorant', 'Senior Software Engineer']
-        : ['PhD Student', 'Senior Software Engineer'],
+        ? ['Ingénieur de recherche', 'Doctorant']
+        : ['Research Engineer', 'PhD Student'],
     affiliation: [
       { '@type': 'Organization', name: 'Inria', url: 'https://www.inria.fr' },
       {
@@ -35,20 +35,20 @@ export function personNode(siteUrl: string, lang: Lang): JsonLd {
     knowsAbout:
       lang === 'fr'
         ? [
+            'Systèmes distribués',
+            'Microservices',
+            'Reconfiguration dynamique',
+            'Optimisation',
             'Systèmes auto-adaptatifs',
             'Cloud Computing',
-            'Microservices',
-            'Java',
-            'Angular',
-            'Spring Boot',
           ]
         : [
+            'Distributed systems',
+            'Microservices',
+            'Dynamic reconfiguration',
+            'Optimisation',
             'Self-adaptive systems',
             'Cloud Computing',
-            'Microservices',
-            'Java',
-            'Angular',
-            'Spring Boot',
           ],
     sameAs: Object.values(SITE.social),
   };

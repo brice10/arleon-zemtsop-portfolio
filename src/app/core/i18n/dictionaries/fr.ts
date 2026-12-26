@@ -21,39 +21,39 @@ export const FR: Dictionary = {
   },
   seo: {
     home: {
-      title: 'Brice Arléon ZEMTSOP NDADJI | Doctorant & Senior Software Engineer',
+      title: 'Brice Arléon ZEMTSOP NDADJI | Ingénieur de recherche en systèmes distribués',
       description:
-        "Doctorant Université de Lille/Inria et Senior Software Engineer avec 6+ ans d'expérience. Expert en systèmes auto-adaptatifs, architecture cloud, microservices et développement full-stack (Java, Angular, Spring Boot).",
+        "Ingénieur de recherche et doctorant à Inria et à l'Université de Lille. Systèmes distribués, microservices, reconfiguration dynamique et optimisation dans le cloud. Auteur du framework AdaptiFlow.",
     },
     about: {
       title: 'À propos | Brice Arléon ZEMTSOP NDADJI',
       description:
-        "Découvrez le parcours de Brice Arléon ZEMTSOP NDADJI : doctorant Inria, Senior Software Engineer avec 6+ ans d'expérience, fondateur de la Soft Development Community. Valeurs, formation et vision.",
+        "Parcours de Brice Arléon ZEMTSOP NDADJI, ingénieur de recherche en systèmes distribués : doctorat à Inria et à l'Université de Lille, 6+ ans d'ingénierie logicielle, valeurs et formation.",
     },
     research: {
-      title: 'Recherche : systèmes auto-adaptatifs & cloud | Brice Arléon ZEMTSOP NDADJI',
+      title: 'Recherche : reconfiguration des systèmes distribués | Brice Arléon ZEMTSOP NDADJI',
       description:
-        "Découvrez mes travaux de recherche sur les systèmes auto-adaptatifs, l'architecture cloud et les microservices. AdaptiFlow, Adaptable TeaStore, publications scientifiques.",
+        "Mes travaux sur la reconfiguration dynamique et l'auto-adaptation des microservices dans le cloud : AdaptiFlow, Adaptable TeaStore et publications scientifiques.",
     },
     projects: {
       title: 'Projets & réalisations | Brice Arléon ZEMTSOP NDADJI',
       description:
-        'Découvrez mes projets : plus de 20 applications livrées, architectures microservices, solutions cloud, applications Angular/Spring Boot. DIMSOFT, NOVALITIX et projets open source.',
+        'Frameworks de recherche pour microservices auto-adaptatifs et plateformes livrées en entreprise : AdaptiFlow, Adaptable TeaStore et plus de 20 projets.',
     },
     experience: {
       title: 'Expérience professionnelle | Brice Arléon ZEMTSOP NDADJI',
       description:
-        'Parcours professionnel de Brice Arléon ZEMTSOP NDADJI : 6+ années en tant que Software Engineer et Team Lead, puis ingénieur de recherche et doctorant chez Inria.',
+        'Parcours de Brice Arléon ZEMTSOP NDADJI : ingénieur de recherche puis doctorant à Inria, après 6+ années comme Software Engineer et Team Lead sur des architectures microservices.',
     },
     blog: {
       title: 'Blog | Brice Arléon ZEMTSOP NDADJI',
       description:
-        'Articles sur la recherche, le développement logiciel, les systèmes auto-adaptatifs et le parcours PhD.',
+        "Articles sur les systèmes distribués, les microservices auto-adaptatifs, la reconfiguration dans le cloud et les coulisses d'une thèse.",
     },
     contact: {
       title: 'Contact & prise de rendez-vous | Brice Arléon ZEMTSOP NDADJI',
       description:
-        'Contactez Brice Arléon ZEMTSOP NDADJI pour vos projets de développement, recherche ou conseil. Réservez un créneau pour un appel découverte gratuit.',
+        'Contactez Brice Arléon ZEMTSOP NDADJI pour un projet autour des systèmes distribués et des microservices, une collaboration de recherche ou un échange technique.',
     },
     notFound: {
       title: 'Page introuvable | Brice Arléon ZEMTSOP NDADJI',
@@ -66,7 +66,7 @@ export const FR: Dictionary = {
   },
   blog: {
     title: 'Réflexions & partages',
-    lead: 'Mes pensées sur la recherche, le développement logiciel, le parcours PhD et les systèmes auto-adaptatifs.',
+    lead: 'Systèmes distribués, microservices auto-adaptatifs et coulisses de ma thèse, expliqués simplement.',
     filters: {
       all: 'Tous',
       research: 'Recherche',

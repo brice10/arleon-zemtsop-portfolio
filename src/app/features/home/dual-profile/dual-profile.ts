@@ -18,40 +18,41 @@ interface ProfileText {
 const TEXT: Record<Lang, Record<Profile, ProfileText>> = {
   fr: {
     engineer: {
-      eyebrow: 'Senior Software Engineer',
-      title: '6+ ans · Team Lead',
-      chips: ['Java', 'Spring Boot', 'Angular', 'DevOps'],
+      eyebrow: 'Je construis',
+      title: 'Microservices',
+      chips: ['Systèmes distribués', 'Java', 'Kubernetes'],
       cta: 'Voir mon expérience',
-      focus: 'Mettre en avant le profil ingénieur',
+      focus: 'Mettre en avant le volet ingénierie',
     },
     researcher: {
-      eyebrow: 'PhD Student',
-      title: 'Univ. Lille · Inria',
-      chips: ['Systèmes auto-adaptatifs', 'Cloud', 'MAPE-K'],
+      eyebrow: 'Je fais évoluer',
+      title: 'Reconfiguration',
+      chips: ['Auto-adaptation', 'Optimisation', 'MAPE-K'],
       cta: 'Voir mes recherches',
-      focus: 'Mettre en avant le profil chercheur',
+      focus: 'Mettre en avant le volet recherche',
     },
   },
   en: {
     engineer: {
-      eyebrow: 'Senior Software Engineer',
-      title: '6+ yrs · Team Lead',
-      chips: ['Java', 'Spring Boot', 'Angular', 'DevOps'],
+      eyebrow: 'I build',
+      title: 'Microservices',
+      chips: ['Distributed systems', 'Java', 'Kubernetes'],
       cta: 'See my experience',
-      focus: 'Highlight the engineer profile',
+      focus: 'Highlight the engineering side',
     },
     researcher: {
-      eyebrow: 'PhD Student',
-      title: 'Univ. Lille · Inria',
-      chips: ['Self-adaptive systems', 'Cloud', 'MAPE-K'],
+      eyebrow: 'I make them adapt',
+      title: 'Reconfiguration',
+      chips: ['Self-adaptation', 'Optimisation', 'MAPE-K'],
       cta: 'See my research',
-      focus: 'Highlight the researcher profile',
+      focus: 'Highlight the research side',
     },
   },
 };
 
 /**
- * Portrait unique partagé en deux profils par un éclair : ingénieur à gauche, chercheur à droite.
+ * Portrait unique partagé par un éclair en deux volets d'un même profil d'ingénieur de recherche :
+ * ce qu'il construit (à gauche) et ce qu'il fait évoluer (à droite).
  * Au survol (ou au focus clavier, ou au toucher) d'une moitié, l'éclair se déplace pour lui laisser
  * la place, elle retrouve ses couleurs et sa carte se déploie ; l'autre moitié s'efface.
  *
